@@ -1,0 +1,22 @@
+/*
+ * see https://developer.myscript.com/docs/interactive-ink/1.4/android/fundamentals/styling
+ * for more information on how to style Interactive Ink content
+ */
+
+.ink {
+    font-family: 'Noto Sans';
+    font-size: 16sp;
+    color: #000000;
+}
+
+.ink .math {
+    font-family: 'STIX Two Math';
+    font-size: 16sp;
+    color: #000000;
+}
+
+.ink .diagram {
+    stroke-width: 2px;
+    stroke: #000000;
+    fill: none;
+}
