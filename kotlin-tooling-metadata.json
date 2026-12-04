@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.1.0",
+  "buildSystem": "Gradle",
+  "projectName": "Notepad",
+  "projectVersion": "7.1.2",
+  "kotlin": {
+    "compilerVersion": "1.9.22",
+    "apiVersion": "2.0",
+    "languageVersion": "1.9"
+  }
+}
